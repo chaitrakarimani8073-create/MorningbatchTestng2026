@@ -6,7 +6,7 @@
         </listener>
     </listeners>
 
-    <test name="SeleniumProject">
+    <test name="testName">
         <packages>
             <package name="testScripts">
             </package>
